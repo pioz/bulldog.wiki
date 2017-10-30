@@ -51,6 +51,8 @@ exit 0
 
 [Here the file](https://github.com/pioz/bulldog/blob/master/bulldog-start-stop).
 
+***
+
 Add right permissions:
 
     $ chmod 755 /etc/init.d/bulldog
