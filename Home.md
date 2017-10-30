@@ -1,3 +1,3 @@
 Welcome to the __Bulldog__ wiki!
 
-* [Systemd script](/wiki/systemd)
+* [Systemd script](wiki/Systemd-script-on-Debian)
